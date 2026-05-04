@@ -46,6 +46,19 @@ PORT=8080 npm run dev
 
 ---
 
+## Interactive API Docs (Swagger UI)
+
+Start the server (`npm run dev`), then open:
+
+| URL | Purpose |
+|-----|---------|
+| **`http://localhost:3000/api-docs`** | Swagger UI — browse and **try every endpoint** in the browser |
+| `http://localhost:3000/api-docs.json` | Raw OpenAPI 3.0 JSON — import into Postman / Insomnia |
+
+The Swagger UI lets you fill in request bodies and fire real HTTP requests against the running server with zero extra tooling.
+
+---
+
 ## API Quick Reference
 
 | Method | Path | Description | Success |
